@@ -1,0 +1,35 @@
+# ─── Dependências ─────────────────────────────────
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ─── Build / Empacotamento ────────────────────────
+dist/
+dist-electron/
+*.exe
+*.msi
+
+# ─── Modelos de IA (muito grandes para Git) ───────
+bundled/models/blobs/
+bundled/ollama/
+*.gguf
+*.bin
+
+# ─── Identidade criptográfica (privada!) ──────────
+*.pem
+hive_identity.json
+
+# ─── IDE / Sistema ────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+Thumbs.db
+.DS_Store
+
+# ─── Logs ─────────────────────────────────────────
+*.log
+npm-debug.log*
