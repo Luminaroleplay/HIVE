@@ -4,12 +4,18 @@ __pycache__/
 *.pyc
 .venv/
 venv/
+.env
+.env.local
 
 # ─── Build / Empacotamento ────────────────────────
 dist/
 dist-electron/
 *.exe
 *.msi
+*.dmg
+*.AppImage
+*.snap
+out/
 
 # ─── Modelos de IA (muito grandes para Git) ───────
 bundled/models/blobs/
@@ -33,3 +39,14 @@ Thumbs.db
 # ─── Logs ─────────────────────────────────────────
 *.log
 npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ─── Testes ───────────────────────────────────────
+coverage/
+.nyc_output/
+
+# ─── OS ───────────────────────────────────────────
+Desktop.ini
+ehthumbs.db
+$RECYCLE.BIN/
